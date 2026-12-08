@@ -1,2 +1,3 @@
 # rungworks-release-code
-RungWorks' release code, posted here only if RungWorks ever stops
+
+This repository is empty on purpose. If RungWorks ever stops, its release code will be posted here as release-code.txt, so paid copies keep working without the license server.
